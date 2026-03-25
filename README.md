@@ -1,0 +1,1 @@
+This is a project that is attempting to find alpha in prop firm algorithmic trading. Since we are able to leverage the firms capital once tests are passed there may be an edge to find in the net EV of running multiple prop firm accounts.
